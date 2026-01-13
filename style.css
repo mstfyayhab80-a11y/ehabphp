@@ -1,0 +1,30 @@
+body {
+    background-color: #f8f9fa; /* خلفية فاتحة */
+    font-family: Arial, sans-serif;
+}
+
+h2, h3 {
+    color: #343a40; /* لون داكن للعناوين */
+    text-align: center;
+}
+
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* ظل لطيف حول البطاقة */
+    border-radius: 10px; /* حواف مستديرة */
+}
+
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+input[type="text"], input[type="email"], input[type="password"], textarea {
+    border-radius: 5px;
+    padding: 8px;
+}
+
+input[type="submit"], .btn {
+    border-radius: 5px;
+}
